@@ -1,0 +1,10 @@
+cat > .gitignore <<'EOF'
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!example.tfvars
+.DS_Store
+.vscode/
+EOF
